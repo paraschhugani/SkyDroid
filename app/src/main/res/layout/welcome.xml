@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/welcome_page"
+    android:layout_width="match_parent" android:layout_height="match_parent"
+    android:background="@drawable/welcome_background"
+    android:fillViewport="true" android:scrollbars="none">
+    <LinearLayout
+        android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:orientation="vertical" android:gravity="center_horizontal"
+        android:paddingHorizontal="26dp" android:paddingTop="17dp" android:paddingBottom="15dp">
+        <LinearLayout android:layout_width="match_parent" android:layout_height="44dp"
+            android:gravity="center_vertical" android:orientation="horizontal">
+            <ImageView android:layout_width="36dp" android:layout_height="36dp"
+                android:importantForAccessibility="no" android:src="@drawable/ic_dive"/>
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                android:layout_marginStart="6dp" android:text="@string/product_name"
+                android:fontFamily="sans-serif" android:textStyle="bold"
+                android:textColor="#192330" android:textSize="26sp" android:letterSpacing="-0.05"/>
+        </LinearLayout>
+        <dev.skydroid.VoiceLoop android:layout_width="match_parent"
+            android:layout_height="215dp" android:layout_weight="0.78"
+            android:importantForAccessibility="no"/>
+        <TextView
+            android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:layout_marginTop="5dp" android:gravity="start"
+            android:accessibilityHeading="true" android:text="@string/welcome_title"
+            android:textColor="#192330" android:textSize="35sp" android:breakStrategy="balanced"
+            android:textStyle="bold" android:lineSpacingMultiplier="0.97"
+            android:fontFamily="sans-serif" android:letterSpacing="-0.052"/>
+        <TextView
+            android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:layout_marginTop="12dp" android:gravity="start"
+            android:text="@string/welcome_description" android:textColor="#536579"
+            android:lineSpacingExtra="4dp" android:breakStrategy="balanced"
+            android:textSize="17sp" />
+        <Space android:layout_width="1dp" android:layout_height="24dp" android:layout_weight="0.22" />
+        <TextView
+            android:id="@+id/welcome_message" android:visibility="gone"
+            android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:layout_marginBottom="14dp" android:textSize="15sp" android:gravity="start"
+            android:textColor="#0B55AE" android:accessibilityLiveRegion="polite" />
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/connect"
+            android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:minHeight="62dp" android:insetTop="0dp" android:insetBottom="0dp"
+            android:paddingHorizontal="13dp" android:paddingVertical="14dp"
+            android:text="@string/connect" android:textAllCaps="false"
+            android:textColor="#FFFFFF" android:textSize="17sp"
+            android:fontFamily="sans-serif-medium" android:letterSpacing="-0.01"
+            android:filterTouchesWhenObscured="true"
+            app:cornerRadius="31dp" app:backgroundTint="#0964D4" app:rippleColor="#40FFFFFF"
+            app:icon="@drawable/dive_wave" app:iconGravity="textStart"
+            app:iconSize="23dp" app:iconPadding="11dp" app:iconTint="#FFFFFF" />
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/settings" android:visibility="gone" style="@style/Widget.Material3.Button.TextButton"
+            android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:layout_marginTop="6dp"
+            android:minHeight="54dp" android:filterTouchesWhenObscured="true"
+            android:text="@string/settings" android:textAllCaps="false"
+            android:textColor="#135CA9" android:textSize="16sp"
+            android:fontFamily="sans-serif-medium" android:letterSpacing="0"
+            app:rippleColor="#11156DD6" />
+    </LinearLayout>
+</ScrollView>

@@ -1,0 +1,4 @@
+<voice-interaction-service xmlns:android="http://schemas.android.com/apk/res/android"
+    android:sessionService="dev.skydroid.AssistantSessions"
+    android:recognitionService="dev.skydroid.NoLocalRecognition"
+    android:supportsAssist="true"/>

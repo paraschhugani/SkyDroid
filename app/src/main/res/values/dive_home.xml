@@ -1,0 +1,30 @@
+<resources>
+    <style name="PreviewTheme" parent="Theme.Material3.Light.NoActionBar">
+        <item name="colorPrimary">#0964D4</item>
+        <item name="colorSurface">#F5F7FA</item>
+        <item name="colorOnPrimary">#FFFFFF</item>
+        <item name="colorPrimaryContainer">#DFEEFF</item>
+        <item name="colorOnPrimaryContainer">#133859</item>
+        <item name="colorSecondary">#405F80</item>
+        <item name="colorSecondaryContainer">#DFE9F4</item>
+        <item name="colorOnSecondaryContainer">#1B334D</item>
+        <item name="colorTertiary">#236DB9</item>
+        <item name="colorOnSurface">#192330</item>
+        <item name="colorSurfaceVariant">#E9EFF5</item>
+        <item name="colorOnSurfaceVariant">#475970</item>
+        <item name="colorSurfaceContainerHigh">#F5F7FA</item>
+        <item name="colorSurfaceContainer">#EDF1F5</item>
+        <item name="colorOutline">#75879B</item>
+        <item name="colorControlActivated">#0964D4</item>
+        <item name="android:windowBackground">@drawable/welcome_background</item>
+        <item name="android:statusBarColor">@android:color/transparent</item>
+        <item name="android:navigationBarColor">@android:color/transparent</item>
+        <item name="android:windowLightStatusBar">true</item>
+        <item name="android:windowLightNavigationBar">true</item>
+    </style>
+    <string name="product_name" translatable="false">SkyDroid</string>
+    <string name="sign_in_verifying">Verifying your ChatGPT account…</string>
+    <string name="stopwatch_start">Start</string>
+    <string name="stopwatch_pause">Pause</string>
+    <string name="stopwatch_resume">Resume</string>
+</resources>

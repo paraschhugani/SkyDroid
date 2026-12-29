@@ -1,0 +1,9 @@
+<resources>
+    <string name="welcome_title">You do the talking. skydroid does the tapping.</string>
+    <string name="welcome_description">Ask SkyDroid to open apps, scroll, and type. See each tap as it happens and stop with one touch.</string>
+    <string name="connect">Login with ChatGPT</string>
+    <string name="settings">Settings</string>
+    <string name="skydroid_bubble_stop">Tap bubble to stop</string>
+    <string name="btn_stop_session">Stop SkyDroid</string>
+    <string name="accessibility_description">While a live session is active, SkyDroid can read the screen, tap controls, scroll and type at your request. Tap the waveform to stop.</string>
+</resources>
